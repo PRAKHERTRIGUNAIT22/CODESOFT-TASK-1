@@ -9,8 +9,6 @@ This is a simple C++ console program that generates a random number between 1 an
 - Feedback if the guess is too high or too low
 - Counts the number of attempts until the correct guess
 
-##  How to Run
 
-### 1. Compile the Program
 
 
